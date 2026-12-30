@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.csv -text
+*.gpkg binary
+*.gz binary
+*.xlsx binary
+*.qgz binary

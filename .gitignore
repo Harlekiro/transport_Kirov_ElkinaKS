@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+results/
+*.gpkg-*
+*.qgz~
+*.qgs~
+*.qgd
+~$*
+*.osm.pbf
+*.zip
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
